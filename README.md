@@ -49,3 +49,8 @@ kino_bot/
 - Kinolarni janr/yil bo'yicha filtrlash
 - "📥 Takliflar" bo'limida bitta xabar ichida oldinga/orqaga navigatsiya
 - Statistikani kunlik/haftalik grafik shaklida ko'rsatish
+## Interfeys namunasi
+
+![Kino Bot interfeys namunasi](screenshots/interface-preview.png)
+
+Bu koddagi menyu va xabarlarga asoslangan namuna interfeys; jonli Telegram chatidan olingan skrinshot emas.
